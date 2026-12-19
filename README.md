@@ -29,8 +29,10 @@ The five chest X-ray datasets are public and are not redistributed here:
 The pooled copy used in this study: https://www.kaggle.com/datasets/adekoyaoluwatobi/ct-image-dataset-for-tuberculosis-detection
 
 ## Reproducing
-1. Install the packages: PyTorch 2.10.0, torchvision 0.25.0, grad-cam [version],
-   imagehash [version], scikit-image [version] (see `requirements.txt`).
+1. 1. Install PyTorch 2.10.0 and torchvision 0.25.0, plus numpy, pandas, scikit-learn,
+   matplotlib, opencv-python, Pillow, scikit-image, imagehash and grad-cam
+   (Grad-CAM++). The notebooks were run on Kaggle; other versions of the
+   remaining packages are likely to work but were not tested.
 2. Point the dataset paths in each notebook to your copy of the data.
 3. Pooled split: `random_state=42`; 10,398 images, test set 2,081. The split depends on
    file order, so check yours: the md5 of the sorted test paths should be
