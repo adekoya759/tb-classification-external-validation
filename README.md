@@ -29,7 +29,7 @@ The five chest X-ray datasets are public and are not redistributed here:
 The pooled copy used in this study: https://www.kaggle.com/datasets/adekoyaoluwatobi/ct-image-dataset-for-tuberculosis-detection
 
 ## Reproducing
-1. 1. Install PyTorch 2.10.0 and torchvision 0.25.0, plus numpy, pandas, scikit-learn,
+1. Install PyTorch 2.10.0 and torchvision 0.25.0, plus numpy, pandas, scikit-learn,
    matplotlib, opencv-python, Pillow, scikit-image, imagehash and grad-cam
    (Grad-CAM++). The notebooks were run on Kaggle; other versions of the
    remaining packages are likely to work but were not tested.
